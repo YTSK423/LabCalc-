@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <title>Smart Lab Calculator</title>
+  <!-- เรียกใช้งานฟอนต์ Inter จาก Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter&display=swap" rel="stylesheet">
+  <style>
+    body {
+      font-family: 'Inter', sans-serif;
+      background: #f2f9ff;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      padding: 40px;
+    }
+
+    .header {
+      display: flex;
+      align-items: center;
+      gap: 15px;
+      margin-bottom: 20px;
+    }
+
+    .header img {
+      width: 150px;
+      height: 150px;
+    }
+
+    h1 {
+      color: #0078D7;
+      margin: 0;
+    }
+
+    .container {
+      display: flex;
+      gap: 50px;
+      flex-wrap: wrap;
+      justify-content: center;
+      width: 100%;
+      max-width: 1000px;
+    }
+
+    .column {
+      background: #eaf4ff;
+      border-radius: 10px;
+      padding: 20px;
+      flex: 1;
+      min-width: 300px;
+    }
+
+    .column h2 {
+      color: #005ea1;
+      margin-bottom: 15px;
+      text-align: center;
+    }
+
+    .column a {
+      display: block;
+      margin: 10px 0;
+      padding: 12px;
+      background: #0078D7;
+      color: white;
+      text-decoration: none;
+      border-radius: 6px;
+      text-align: center;
+      font-weight: bold;
+    }
+
+    .column a:hover {
+      background: #005ea1;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="header">
+    <img src="img/calculator-icon.png" alt="Calculator Icon">
+    <h1>Smart Lab Calculator</h1>
+  </div>
+
+  <div class="container">
+    <div class="column">
+      <h2>🧪 คำนวณผลทดสอบยางแห้ง</h2>
+      <a href="dirt.html">→ ปริมาณสิ่งสกปรก (%Dirt)</a>
+      <a href="ash.html">→ ปริมาณเถ้า (%Ash)</a>
+      <a href="N.html">→ ปริมาณไนโตรเจน (%N)</a>
+      <a href="VM.html">→ ปริมาณสิ่งระเหย (%VM)</a>
+      <a href="PRI.html">→ ดัชนีความอ่อนตัว (PRI)</a>
+      <a href="MV.html">→ ความหนืดมูนนี (MV)</a>
+	<a href="C.html">→ สี (Color)</a>
+    </div>
+
+    <div class="column">
+      <h2>💧 คำนวณผลทดสอบน้ำยาง</h2>
+      <a href="TSC.html">→ ปริมาณของแข็งทั้งหมด (TSC)</a>
+      <a href="DRC.html">→ ปริมาณเนื้อยางแห้ง (DRC)</a>
+      <a href="AM.html">→ ความเป็นด่าง</a>
+      <a href="VFA.html">→ ปริมาณกรดไขมันที่ระเหยได้ (VFA)</a>
+    </div>
+  </div>
+
+</body>
+</html>
